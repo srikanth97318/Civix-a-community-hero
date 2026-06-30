@@ -1,0 +1,6 @@
+{
+  "name": "Community Hero",
+  "description": "Hyperlocal civic action platform paired with an advanced High-Fidelity Design Showcase featuring TIDY (isometric SaaS layout with 3D mesh canvas) and SCARABYTH (dark avant-garde creative portfolio with fluid chrome and interactive particle physics).",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

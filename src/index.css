@@ -1,0 +1,18 @@
+@import url('https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,600;1,300&family=Space+Grotesk:wght@300;500;700&family=Inter:wght@300;400;600;800&family=Fira+Mono&display=swap');
+@import "tailwindcss";
+
+@layer base {
+  .font-serif-luxury {
+    font-family: 'Cormorant Garamond', Georgia, serif;
+  }
+  .font-display-tech {
+    font-family: 'Space Grotesk', system-ui, sans-serif;
+  }
+  .font-sans-clean {
+    font-family: 'Inter', system-ui, sans-serif;
+  }
+  .font-mono-raw {
+    font-family: 'Fira Mono', monospace;
+  }
+}
+
